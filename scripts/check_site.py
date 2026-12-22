@@ -42,7 +42,7 @@ class Page(HTMLParser):
         if self.in_title: self.title += data
         if self.in_json: self.json_text += data
 
-paths = [ROOT/'index.html', ROOT/'cv/index.html', *sorted((ROOT/'projets').glob('*/index.html'))]
+paths = [ROOT/'index.html', ROOT/'cv/index.html', ROOT/'mentions-legales/index.html', *sorted((ROOT/'projets').glob('*/index.html'))]
 pages = {f: Page(f) for f in paths}
 home = pages[ROOT/'index.html']
 assert home.google_verifications.count(GOOGLE_VERIFICATION) == 1, (

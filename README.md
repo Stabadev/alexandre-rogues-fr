@@ -70,7 +70,7 @@ python3 scripts/check_site.py
 node --check site.js
 ```
 
-Le contrôle statique vérifie les huit pages, titres et descriptions uniques, canoniques, partage, JSON-LD, ressources, ancres, images et correspondance exacte avec le sitemap. Il ne mesure ni rendu ni performances. Les dates du sitemap correspondent à la refonte du 22 décembre 2026 ; les modifier uniquement après un changement réel de la page, jamais automatiquement à chaque déploiement.
+Le contrôle statique vérifie les neuf pages, titres et descriptions uniques, canoniques, partage, JSON-LD, ressources, ancres, images et correspondance exacte avec le sitemap. Il ne mesure ni rendu ni performances. Les dates du sitemap correspondent à la refonte du 22 décembre 2026 ; les modifier uniquement après un changement réel de la page, jamais automatiquement à chaque déploiement.
 
 Lighthouse 13.9.1, le 22 décembre 2026, en local : 100/100 dans les quatre catégories, mobile et desktop, sur l’accueil, le CV et les fiches professeur et CompéNote. Tester l’accueil et `/projets/visiontrafic/` en mobile et desktop avec Lighthouse dans Chrome, en consignant version du navigateur/Lighthouse, date, URL, mode et conditions de throttling. Vérifier aussi le clavier, le menu, les contrastes et le rendu à 360, 390, 768 et 1440 px. Un score ne garantit ni accessibilité exhaustive, ni indexation, ni classement.
 
